@@ -1,0 +1,13 @@
+{
+  "name": "mondulo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Weekly Attendance & Payroll - static single-page app backed by Supabase",
+  "scripts": {
+    "dev": "serve . --listen tcp://0.0.0.0:3000 --no-clipboard",
+    "start": "serve . --listen tcp://0.0.0.0:3000 --no-clipboard"
+  },
+  "devDependencies": {
+    "serve": "^14.2.8"
+  }
+}
